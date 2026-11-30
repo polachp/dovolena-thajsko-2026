@@ -390,6 +390,7 @@ Večer v horkých pramenech v Ranongu a pak tři dny lenošení na klidném ostr
 - **Ao Kwang Peeb:** malá skrytá zátoka u džungle.
 - **Kajak v mangrovech:** klidné pádlování bez průvodce v mangrovech kousek od ubytování, ptáci a s trochou štěstí opice.
 - **Zářící plankton:** v prosinci ho jeden průvodce viděl při brodění u Ao Khao Kwai, záruka žádná.
+- **Šnorchlování na okolních ostrovech (volitelně):** výlet lodí na ostrůvky Koh Kam, Koh Khang Kao a Koh Yee Pun, když vás lenošení přestane bavit.
 
 #### Zastávka v Chumphonu (Pá 4. 12., volitelně)
 
@@ -425,11 +426,15 @@ Loď přistane na východě, pláže jsou na západě. Skútr si půjčte u mola
 - **Ao Kwang Peeb:** asi 10 minut pěšky od skútru, bez služeb, vezměte vodu a jídlo a nezůstávejte do večera.
 - **Secret Beach:** při odlivu vynechte, jsou tam kameny.
 - **Wat Koh Phayam:** jediný chrám na ostrově, u mola. Malý vesnický chrám, s trochou štěstí tu uvidíte mnichy (kolik jich tu žije, je neověřené). Leží hned u mola, kde si půjčíte skútr, takže nepotřebujete taxi.
-- Šnorchlování tu moc nestojí za to, nechte ho na Koh Yao Noi.
+- Přímo u ostrova šnorchlování moc nestojí za to, lepší je výlet lodí (blok Šnorchlování na okolních ostrovech níže).
 
 #### Kajak v mangrovech
 
-Mangrovy v jihozápadním rohu Ao Khao Kwai, kousek od ubytování. Klidné pádlování bez průvodce, ptáci a s trochou štěstí opice. Kde se kajak půjčuje, zjistěte na recepci. Jeďte při přílivu (sekce Seznam povinného vybavení), nezajíždějte hluboko a vezměte dry bag. Poloha a půjčovna nejsou ověřené.
+Mangrovy v jihozápadním rohu Ao Khao Kwai, kousek od ubytování, mangrovový les se táhne mezi Ao Khao Kwai a Ao Yai. Klidné pádlování bez průvodce, ptáci a s trochou štěstí opice. Kajak jde podle jednoho průvodce půjčit i na hlavních plážích, jinak se zeptejte na recepci. Jeďte při přílivu (sekce Seznam povinného vybavení), nezajíždějte hluboko a vezměte dry bag. Poloha a půjčovna nejsou ověřené.
+
+#### Šnorchlování na okolních ostrovech (volitelně)
+
+Dobrá náplň pro den, kdy už samotné lenošení nebaví, nejlépe 6. nebo 7. 12. Z Koh Phayam se jezdí lodí na ostrůvky Koh Kam, Koh Khang Kao a Koh Yee Pun v národním parku Laem Son, kde je šnorchlování mnohem lepší než u samotného ostrova. Výlet zařídí recepce nebo kanceláře u mola, ideálně den předem. Cena, délka výletu, vstup do parku a jestli je v ceně maska a šnorchl, jsou neověřené. Jezdí se i na vzdálenější ostrovy Surin, to je ale celodenní výlet s dlouhou plavbou, pro slow tempo spíš ne. Jak na šnorchlování je v sekci Šnorchlování a noční safari.
 
 #### Zářící plankton
 

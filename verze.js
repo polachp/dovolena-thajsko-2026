@@ -1423,5 +1423,18 @@ window.THAJSKO_VERZE = [
     ],
     "commit": "507cb42",
     "md": "thajsko-bangkok-phuket.md"
+  },
+  {
+    "id": "v114",
+    "datum": "30. 11. 2026",
+    "nazev": "Koh Phayam: šnorchlování na okolních ostrovech",
+    "zmeny": [
+      "Fáze 3: nový volitelný blok Šnorchlování na okolních ostrovech (výlet lodí na Koh Kam, Koh Khang Kao a Koh Yee Pun v národním parku Laem Son, zařídit den předem na recepci nebo u mola, cena a podrobnosti neověřené) a odpovídající bod v seznamu co uvidíte.",
+      "Fáze 3, Pláže a místa: místo rady nechat šnorchlování na Koh Yao Noi odkaz na výlet lodí.",
+      "Fáze 3, Kajak v mangrovech: mangrovy se táhnou mezi Ao Khao Kwai a Ao Yai, kajak jde podle jednoho průvodce půjčit i na hlavních plážích.",
+      "Počet fází, nocí i data jsou beze změny proti v113."
+    ],
+    "commit": "eaa8f74",
+    "md": "thajsko-bangkok-phuket.md"
   }
 ];
