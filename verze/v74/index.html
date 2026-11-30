@@ -320,9 +320,10 @@ article ul.see .lbl{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px
 article .opt{font-family:var(--display);font-size:13px;font-weight:600;color:var(--saffron-text);margin-left:8px;white-space:nowrap}
 article ul.see .opt{margin-left:0}
 article ul.see .txt{display:block}
-article ul.see .mapy{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-article ul.see a.pin{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 8px;border:1px solid var(--line);border-radius:999px;font-family:var(--display);font-size:13px;font-weight:600;line-height:1.4;color:var(--accent);text-decoration:none;background:var(--bg)}
-article ul.see a.pin::before{content:"";width:8px;height:8px;border:2px solid currentColor;border-radius:50% 50% 50% 0;transform:rotate(-45deg);margin-top:-2px;box-sizing:content-box}
+article ul.see a.lbl-a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+article ul.see a.lbl-a::after{content:"";display:inline-block;width:6px;height:6px;margin:0 2px 2px 7px;border:2px solid currentColor;border-radius:50% 50% 50% 0;transform:rotate(-45deg);vertical-align:middle}
+article ul.see .mapy{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+article ul.see .mapy a.pin{color:var(--accent)}
 article li::marker{color:var(--accent)}
 /* checkboxy v seznamu (Markdown - [ ] a - [x]), hotové body přeškrtnuté */
 article li:has(>input[type=checkbox]){list-style:none;position:relative}
@@ -1293,18 +1294,25 @@ body.na-dnes header.top .odpocet{display:none}
       while(st.nextSibling) t.appendChild(st.nextSibling);
       if(t.firstChild&&t.firstChild.nodeType===3) t.firstChild.nodeValue=t.firstChild.nodeValue.replace(/^\s+/,'');
       x.appendChild(t);
-      // odkazy [mapa](...) a [mapa: název](...) do Google Maps jako tlačítka pod textem (od v115)
+      // odkazy [mapa](...) a [mapa: název](...) do Google Maps (od v115): od 30. 11. 2026 je odkazem nadpis bodu (první místo),
+      // u bodu s víc místy je pod textem řádek Místa s obyčejnými odkazy na všechna. Odkazy zůstávají s třídou pin kvůli číslům na mapě.
       var ma=[].filter.call(t.querySelectorAll('a'),function(a){return /^mapa\b/i.test(a.textContent.trim())&&(a.getAttribute('href')||'').indexOf(GMAPS)===0});
       if(ma.length){
-        var r=document.createElement('span'); r.className='mapy';
-        ma.forEach(function(a){
-          var m2=a.textContent.trim().match(/^mapa\s*:\s*(.+)$/i);
-          a.textContent=m2?m2[1]:'Mapa'; a.className='pin'; a.target='_blank'; a.rel='noopener';
-          a.setAttribute('aria-label','Otevřít v Google Maps: '+(m2?m2[1]:st.firstChild.nodeValue));
-          r.appendChild(a);
-        });
+        var jm=st.firstChild.nodeValue, h0=ma[0].getAttribute('href');
+        var la=document.createElement('a'); la.className='lbl-a'; la.href=h0; la.target='_blank'; la.rel='noopener'; la.textContent=jm;
+        la.setAttribute('aria-label',jm+', otevřít v Google Maps');
+        st.replaceChild(la,st.firstChild);
+        if(ma.length>1){
+          var r=document.createElement('span'); r.className='mapy'; r.appendChild(document.createTextNode('Místa: '));
+          ma.forEach(function(a,k){
+            var m2=a.textContent.trim().match(/^mapa\s*:\s*(.+)$/i);
+            a.textContent=m2?m2[1]:jm; a.className='pin'; a.target='_blank'; a.rel='noopener';
+            if(k) r.appendChild(document.createTextNode(' · '));
+            r.appendChild(a);
+          });
+          x.appendChild(r);
+        } else {ma[0].className='pin'; ma[0].hidden=true}
         t.normalize(); if(t.lastChild&&t.lastChild.nodeType===3) t.lastChild.nodeValue=t.lastChild.nodeValue.replace(/\s+$/,'');
-        x.appendChild(r);
       }
     });
   }
