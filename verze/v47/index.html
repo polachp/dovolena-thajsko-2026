@@ -324,6 +324,8 @@ article ul.see a.lbl-a{color:var(--accent);text-decoration:underline;text-decora
 article ul.see a.lbl-a::after{content:"";display:inline-block;width:6px;height:6px;margin:0 2px 2px 7px;border:2px solid currentColor;border-radius:50% 50% 50% 0;transform:rotate(-45deg);vertical-align:middle}
 article ul.see .mapy{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
 article ul.see .mapy a.pin{color:var(--accent)}
+article ul.see .pruvodce-r{display:block;margin-top:4px;font-size:14px}
+article ul.see a.pruvodce{color:var(--accent);text-underline-offset:3px}
 article li::marker{color:var(--accent)}
 /* checkboxy v seznamu (Markdown - [ ] a - [x]), hotové body přeškrtnuté */
 article li:has(>input[type=checkbox]){list-style:none;position:relative}
@@ -941,6 +943,22 @@ body.na-dnes header.top .odpocet{display:none}
     s.mapaBody=out.length>0?out:null;
     return s.mapaBody;
   }
+  // Průvodcovský dotaz pro Claude k bodu seznamu co uvidíte (od 30. 11. 2026). Text se předvyplní v novém chatu, odeslat ho musí uživatel.
+  function promptPruvodce(misto,popis,fi,sour,volit){
+    return 'Buď náš osobní průvodce. Jsme mladý pár na pomalé cestě po jižním Thajsku, vyhýbáme se masovým turistickým místům a nespěcháme.\n\n'+
+      'Místo nebo zážitek: '+misto+'\n'+
+      'Kde: '+fi.nazev+' (fáze '+fi.faze+' naší trasy'+(fi.kdy?', '+fi.kdy.replace(/^[^,]*\bnoc\S*,\s*/,'')+' 2026':'')+')\n'+
+      (sour?'Souřadnice: '+sour[1]+', '+sour[2]+'\n':'')+
+      (popis?'Z našeho itineráře: '+popis+(volit?' (volitelný bod)':'')+'\n':'')+
+      '\nNapiš česky, věcně a bez marketingového tónu:\n'+
+      '1. Co tu uvidíme a proč to stojí za to (3 až 5 vět).\n'+
+      '2. Historie a souvislosti, stručně.\n'+
+      '3. Tři až pět zajímavostí, příběhů nebo legend, které v běžných průvodcích nebývají.\n'+
+      '4. Na co se na místě zaměřit, kdy přijít, aby tam bylo co nejméně lidí, a jak se chovat (oblečení, etiketa, zvířata).\n'+
+      '5. Praktické informace: vstupné, otevírací doba, jak se tam dostat, kde se poblíž dobře najíst. Aktuální údaje ověř na webu a napiš, co se ověřit nepodařilo.\n'+
+      '6. Jedna nebo dvě méně známé věci poblíž, které stojí za zastávku.\n\n'+
+      'Na konci mi nabídni, že můžeme pokračovat otázkami přímo na místě.';
+  }
   function cislaSeznamu(s){
     var ul=null, m={};
     for(var k=0;k<s.uzly.length&&!ul;k++){var n=s.uzly[k]; if(n.nodeType!==1) continue; if(n.tagName==='DETAILS') break; if(n.tagName==='UL') ul=n}
@@ -1171,7 +1189,7 @@ body.na-dnes header.top .odpocet{display:none}
       h2.innerHTML='<span class="postup" aria-hidden="true">'+tk+'<span>fáze '+fz+' z '+nf+'</span></span>'+
         '<span class="hl"><span class="cislo"><small>Fáze</small><b>'+fz+'</b></span><span class="nazev">'+esc(nz)+'</span></span>'+
         (kdy?'<span class="kdy">'+esc(kdy)+'</span>':'');
-      coUvidite(art);
+      coUvidite(art,{faze:fz,nazev:nz,kdy:kdy});
     }
     // mapa fáze: pod krátkým popisem, jen u fáze, jejíž blok Mapy má tabulku bodů (od v56)
     var mb=s.faze?bodyFaze(s):null;
@@ -1275,7 +1293,7 @@ body.na-dnes header.top .odpocet{display:none}
   // ---- seznam co uvidíte u fáze: první seznam, jehož položky začínají tučným názvem (- **Místo:** věta) ----
   // Název dostane vlastní řádek, „(volitelně)“ se ukáže jako popisek a značka před položkou je prstenec místo plného kruhu.
   // Stránka se při návratu vykresluje ze stejných uzlů, proto se seznam upravuje jen jednou.
-  function coUvidite(art){
+  function coUvidite(art,fi){
     var ul=null;
     for(var n=art.firstElementChild;n;n=n.nextElementSibling){
       if(n.tagName==='DETAILS') break;
@@ -1313,6 +1331,15 @@ body.na-dnes header.top .odpocet{display:none}
           x.appendChild(r);
         } else {ma[0].className='pin'; ma[0].hidden=true}
         t.normalize(); if(t.lastChild&&t.lastChild.nodeType===3) t.lastChild.nodeValue=t.lastChild.nodeValue.replace(/\s+$/,'');
+      }
+      // odkaz Průvodce v Claude: nový chat na claude.ai s předvyplněným průvodcovským dotazem k bodu (od 30. 11. 2026)
+      if(fi){
+        var popis=[].map.call(t.childNodes,function(n){return n.nodeType===1&&n.classList.contains('pin')?'':n.textContent}).join('').replace(/\s+/g,' ').trim();
+        var sour=ma.length?(ma[0].getAttribute('href')||'').match(/query=(-?\d+\.\d+)%2C(-?\d+\.\d+)/):null;
+        var pr=document.createElement('a'); pr.className='pruvodce'; pr.target='_blank'; pr.rel='noopener';
+        pr.href='https://claude.ai/new?q='+encodeURIComponent(promptPruvodce(st.textContent.replace(/volitelně$/,'').trim(),popis,fi,sour,x.classList.contains('v')));
+        pr.textContent='Průvodce v Claude';
+        var rp=document.createElement('span'); rp.className='pruvodce-r'; rp.appendChild(pr); x.appendChild(rp);
       }
     });
   }
