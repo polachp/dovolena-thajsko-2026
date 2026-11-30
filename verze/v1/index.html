@@ -324,8 +324,10 @@ article ul.see a.lbl-a{color:var(--accent);text-decoration:underline;text-decora
 article ul.see a.lbl-a::after{content:"";display:inline-block;width:6px;height:6px;margin:0 2px 2px 7px;border:2px solid currentColor;border-radius:50% 50% 50% 0;transform:rotate(-45deg);vertical-align:middle}
 article ul.see .mapy{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
 article ul.see .mapy a.pin{color:var(--accent)}
-article ul.see .pruvodce-r{display:block;margin-top:4px;font-size:14px}
-article ul.see a.pruvodce{color:var(--accent);text-underline-offset:3px}
+/* odkaz Průvodce v Claude jako ikonka kompasu vpravo na řádku s názvem bodu (od 30. 11. 2026, dřív text pod bodem) */
+article ul.see a.pruvodce{margin-left:auto;align-self:center;flex:none;display:grid;place-items:center;width:28px;height:28px;margin-top:-3px;margin-bottom:-3px;border-radius:8px;color:var(--accent)}
+article ul.see a.pruvodce:hover{background:var(--line)}
+article ul.see a.pruvodce svg{width:19px;height:19px;display:block}
 article li::marker{color:var(--accent)}
 /* checkboxy v seznamu (Markdown - [ ] a - [x]), hotové body přeškrtnuté */
 article li:has(>input[type=checkbox]){list-style:none;position:relative}
@@ -1334,14 +1336,15 @@ body.na-dnes header.top .odpocet{display:none}
         } else {ma[0].className='pin'; ma[0].hidden=true}
         t.normalize(); if(t.lastChild&&t.lastChild.nodeType===3) t.lastChild.nodeValue=t.lastChild.nodeValue.replace(/\s+$/,'');
       }
-      // odkaz Průvodce v Claude: nový chat na claude.ai s předvyplněným průvodcovským dotazem k bodu (od 30. 11. 2026)
+      // odkaz Průvodce v Claude: nový chat na claude.ai s předvyplněným průvodcovským dotazem k bodu (od 30. 11. 2026), ikonka kompasu na konci řádku s názvem
       if(fi){
         var popis=[].map.call(t.childNodes,function(n){return n.nodeType===1&&n.classList.contains('pin')?'':n.textContent}).join('').replace(/\s+/g,' ').trim();
         var sour=ma.length?(ma[0].getAttribute('href')||'').match(/query=(-?\d+\.\d+)%2C(-?\d+\.\d+)/):null;
         var pr=document.createElement('a'); pr.className='pruvodce'; pr.target='_blank'; pr.rel='noopener';
         pr.href='https://claude.ai/new?q='+encodeURIComponent(promptPruvodce(st.textContent.replace(/volitelně$/,'').trim(),popis,fi,sour,x.classList.contains('v')));
-        pr.textContent='Průvodce v Claude';
-        var rp=document.createElement('span'); rp.className='pruvodce-r'; rp.appendChild(pr); x.appendChild(rp);
+        pr.setAttribute('aria-label','Průvodce v Claude: '+st.textContent.replace(/volitelně$/,'').trim()); pr.title='Průvodce v Claude';
+        pr.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 16l2-6l6-2l-2 6z"/></svg>';
+        st.appendChild(pr);
       }
     });
   }
