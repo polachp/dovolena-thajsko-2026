@@ -156,6 +156,11 @@ nav.rail{display:none}
 .mapa-bod.t-must span{border-radius:50%;background:var(--accent);border:3px solid var(--surface)}
 .mapa-bod.t-volit span{border-radius:50%;background:var(--surface);border:4px solid var(--saffron)}
 .mapa-bod.t-zazemi span{border-radius:4px;background:var(--muted);border:2px solid var(--surface)}
+.mapa-bod.cis span{width:auto;min-width:26px;height:26px;padding:0 5px;display:grid;place-items:center;border-radius:13px;font-family:var(--display);font-size:13px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.mapa-bod.t-must.cis span{color:#fff;border-width:2px}
+.mapa-bod.t-volit.cis span{color:var(--ink);border-width:3px}
+.mapa-bod.t-ubyt span{width:28px;height:28px;display:grid;place-items:center;border-radius:7px;background:var(--muted);border:2px solid var(--surface)}
+.mapa-bod.t-ubyt svg,.mapa-legenda .t-ubyt svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
 .mapa-bod:focus{outline:none}
 .mapa-bod:focus-visible span{outline:2px solid var(--ink);outline-offset:2px}
 .mapa-legenda{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;padding:0;list-style:none;font-family:var(--display);font-size:13px;color:var(--muted)}
@@ -164,6 +169,9 @@ nav.rail{display:none}
 .mapa-legenda .t-must i{border-radius:50%;background:var(--accent)}
 .mapa-legenda .t-volit i{border-radius:50%;background:var(--surface);border:3px solid var(--saffron)}
 .mapa-legenda .t-zazemi i{border-radius:3px;background:var(--muted)}
+.mapa-legenda .t-ubyt i{width:18px;height:18px;border-radius:4px;background:var(--muted);display:grid;place-items:center}
+.mapa-legenda .t-ubyt svg{width:13px;height:13px}
+.mapa-legenda .pozn{flex-basis:100%;font-size:12px}
 .mapa .leaflet-popup-content-wrapper,.mapa .leaflet-popup-tip{background:var(--surface);color:var(--ink)}
 .mapa .leaflet-popup-content{margin:10px 14px;font-family:var(--display);font-size:14px;line-height:1.35}
 .mapa-popup b{display:block;font-weight:600}
@@ -303,10 +311,11 @@ article h3.phase .cislo b{font-size:84px;font-weight:800;font-variation-settings
 article h3.phase .nazev{font-size:clamp(1.45rem,6vw,2.3rem);font-weight:700;font-variation-settings:"wdth" 85;line-height:1.05;letter-spacing:-.01em;padding-bottom:4px;text-wrap:balance}
 article h3.phase .kdy{display:block;margin-top:8px;font-size:14px;font-weight:600;color:var(--accent)}
 /* seznam co uvidíte: plný kruh = must see, prstenec = volitelně (stejně jako legenda mapy fáze) */
-article ul.see{list-style:none;padding:0;margin:0 0 20px}
-article ul.see>li{position:relative;padding-left:22px;margin:0 0 12px}
-article ul.see>li::before{content:"";position:absolute;left:2px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--accent);box-sizing:border-box}
-article ul.see>li.v::before{background:transparent;border:3px solid var(--saffron)}
+article ul.see{list-style:none;padding:0;margin:0 0 20px;counter-reset:see}
+article ul.see>li{position:relative;padding-left:32px;margin:0 0 12px;counter-increment:see}
+/* od 30. 11. 2026 číslo bodu v kroužku, stejné číslo je na mapě fáze */
+article ul.see>li::before{content:counter(see);position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;box-sizing:border-box;display:grid;place-items:center;font-family:var(--display);font-size:12px;font-weight:800;line-height:1}
+article ul.see>li.v::before{background:var(--surface);color:var(--ink);border:3px solid var(--saffron)}
 article ul.see .lbl{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-family:var(--display);font-size:15px;font-weight:700;line-height:1.3}
 article .opt{font-family:var(--display);font-size:13px;font-weight:600;color:var(--saffron-text);margin-left:8px;white-space:nowrap}
 article ul.see .opt{margin-left:0}
@@ -903,10 +912,10 @@ body.na-dnes header.top .odpocet{display:none}
   var TYPY={
     'must see':{trida:'t-must',nazev:'Must see',legenda:'Must see',z:300},
     'volitelně':{trida:'t-volit',nazev:'Volitelně',legenda:'Volitelně',z:200},
-    'ubytování':{trida:'t-zazemi',nazev:'Ubytování',legenda:'Ubytování a doprava',z:100},
-    'doprava':{trida:'t-zazemi',nazev:'Doprava',legenda:'Ubytování a doprava',z:100}
+    'ubytování':{trida:'t-ubyt',nazev:'Ubytování',legenda:'Ubytování',z:150},
+    'doprava':{trida:'t-zazemi',nazev:'Doprava',legenda:'Doprava',z:100}
   };
-  var GMAPS='https://www.google.com/maps/';
+  var GMAPS='https://www.google.com/maps/', DOMEK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5"/><path d="M6 10v9.5h4.5v-5h3v5H18V10"/></svg>';
   function bodyFaze(s){
     if(s.mapaBody!==undefined) return s.mapaBody;
     var out=[];
@@ -927,13 +936,28 @@ body.na-dnes header.top .odpocet{display:none}
         });
       });
     });
+    // čísla bodů podle pořadí v seznamu co uvidíte: položka seznamu odkazuje na bod stejnou adresou do Google Maps (od 30. 11. 2026)
+    var cis=cislaSeznamu(s);
+    out.forEach(function(b){b.cisla=cis[b.href]||null});
     s.mapaBody=out.length>0?out:null;
     return s.mapaBody;
+  }
+  function cislaSeznamu(s){
+    var ul=null, m={};
+    for(var k=0;k<s.uzly.length&&!ul;k++){var n=s.uzly[k]; if(n.nodeType!==1) continue; if(n.tagName==='DETAILS') break; if(n.tagName==='UL') ul=n}
+    if(!ul) return m;
+    Array.prototype.forEach.call(ul.children,function(li,i){
+      Array.prototype.forEach.call(li.querySelectorAll('a'),function(a){
+        var h=a.getAttribute('href')||'';
+        if(h.indexOf(GMAPS)===0&&(a.classList.contains('pin')||/^mapa\b/i.test(a.textContent.trim()))){(m[h]=m[h]||[]); if(m[h].indexOf(i+1)<0) m[h].push(i+1)}
+      });
+    });
+    return m;
   }
   function popupBodu(b){
     var d=document.createElement('div'); d.className='mapa-popup';
     var n=document.createElement('b'); n.textContent=b.nazev; d.appendChild(n);
-    var t=document.createElement('span'); t.className='typ'; t.textContent=TYPY[b.typ].nazev; d.appendChild(t);
+    var t=document.createElement('span'); t.className='typ'; t.textContent=TYPY[b.typ].nazev+(b.cisla?', bod '+b.cisla.join(' a ')+' v seznamu':''); d.appendChild(t);
     if(b.pribl){var p=document.createElement('span'); p.className='pribl'; p.textContent='Poloha je přibližná'; d.appendChild(p)}
     var a=document.createElement('a'); a.href=b.href; a.target='_blank'; a.rel='noopener'; a.textContent='Otevřít v Google Maps'; d.appendChild(a);
     return d;
@@ -951,11 +975,11 @@ body.na-dnes header.top .odpocet{display:none}
       body.forEach(function(b){
         var ty=TYPY[b.typ];
         var m=L.marker([b.lat,b.lon],{
-          icon:L.divIcon({className:'mapa-bod '+ty.trida,html:'<span></span>',iconSize:[32,32],iconAnchor:[16,16],popupAnchor:[0,-12]}),
-          title:b.nazev,alt:b.nazev,keyboard:true,riseOnHover:true,zIndexOffset:ty.z
+          icon:L.divIcon({className:'mapa-bod '+ty.trida+(b.cisla?' cis':''),html:b.typ==='ubytování'?'<span>'+DOMEK+'</span>':'<span>'+(b.cisla?b.cisla.join(','):'')+'</span>',iconSize:[32,32],iconAnchor:[16,16],popupAnchor:[0,-12]}),
+          title:b.nazev,alt:b.nazev,keyboard:true,riseOnHover:true,zIndexOffset:ty.z+(b.cisla?200:0)
         });
         // prvek značky vzniká až po přidání na mapu, proto role a popisek až tehdy
-        m.on('add',function(){var e=m.getElement(); if(e){e.setAttribute('role','button'); e.setAttribute('aria-label',b.nazev+', '+ty.nazev.toLowerCase())}});
+        m.on('add',function(){var e=m.getElement(); if(e){e.setAttribute('role','button'); e.setAttribute('aria-label',(b.cisla?'Bod '+b.cisla.join(' a ')+': ':'')+b.nazev+', '+ty.nazev.toLowerCase())}});
         m.bindPopup(popupBodu(b),{autoPanPadding:[12,12],maxWidth:260});
         m.addTo(map);
       });
@@ -1068,7 +1092,8 @@ body.na-dnes header.top .odpocet{display:none}
   }
   function legendaFaze(body){
     var videno={}, out=[];
-    body.forEach(function(b){var ty=TYPY[b.typ]; if(!videno[ty.trida]){videno[ty.trida]=1; out.push('<li class="'+ty.trida+'"><i></i>'+esc(ty.legenda)+'</li>')}});
+    body.forEach(function(b){var ty=TYPY[b.typ]; if(!videno[ty.trida]){videno[ty.trida]=1; out.push('<li class="'+ty.trida+'"><i>'+(b.typ==='ubytování'?DOMEK:'')+'</i>'+esc(ty.legenda)+'</li>')}});
+    if(body.some(function(b){return b.cisla})) out.push('<li class="pozn">Číslo na mapě je pořadí bodu v seznamu pod mapou</li>');
     return '<ul class="mapa-legenda" aria-label="Legenda mapy">'+out.join('')+'</ul>';
   }
 
