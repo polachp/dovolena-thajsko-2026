@@ -1436,5 +1436,17 @@ window.THAJSKO_VERZE = [
     ],
     "commit": "eaa8f74",
     "md": "thajsko-bangkok-phuket.md"
+  },
+  {
+    "id": "v115",
+    "datum": "30. 11. 2026",
+    "nazev": "Odkazy do map u bodů co uvidíte",
+    "zmeny": [
+      "Seznam co uvidíte u všech fází: u bodů, které mají místo na mapě fáze, jsou odkazy do Google Maps se stejnými souřadnicemi jako v bloku Mapy (u bodu s více místy jeden odkaz na každé). Bez odkazu zůstaly body bez konkrétního místa: zářící plankton, šnorchlování na okolních ostrovech, pláže u Klong Jark, kajak na Kudu, mangrovy na Koh Yao Yai a masáž.",
+      "Lávka v mangrovech a hulmani v Sam Roi Yot odkazují na ředitelství parku (lávka na mapě fáze 2 není).",
+      "Počet fází, nocí i data jsou beze změny proti v114."
+    ],
+    "commit": "a6d8b34",
+    "md": "thajsko-bangkok-phuket.md"
   }
 ];

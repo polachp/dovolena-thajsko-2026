@@ -2,6 +2,14 @@
 
 Itinerář Thajsko, aktuálně směr Bangkok → Phuket. Nejnovější verze nahoře.
 
+## v115: Odkazy do map u bodů co uvidíte (30. 11. 2026)
+
+[web](https://polachp.github.io/dovolena-thajsko-2026/verze/v115/) · [Markdown](verze/v115/thajsko-bangkok-phuket.md) · [rozdíl proti v114](https://github.com/polachp/dovolena-thajsko-2026/compare/eaa8f74...a6d8b34)
+
+- Seznam co uvidíte u všech fází: u bodů, které mají místo na mapě fáze, jsou odkazy do Google Maps se stejnými souřadnicemi jako v bloku Mapy (u bodu s více místy jeden odkaz na každé). Bez odkazu zůstaly body bez konkrétního místa: zářící plankton, šnorchlování na okolních ostrovech, pláže u Klong Jark, kajak na Kudu, mangrovy na Koh Yao Yai a masáž.
+- Lávka v mangrovech a hulmani v Sam Roi Yot odkazují na ředitelství parku (lávka na mapě fáze 2 není).
+- Počet fází, nocí i data jsou beze změny proti v114.
+
 ## v114: Koh Phayam: šnorchlování na okolních ostrovech (30. 11. 2026)
 
 [web](https://polachp.github.io/dovolena-thajsko-2026/verze/v114/) · [Markdown](verze/v114/thajsko-bangkok-phuket.md) · [rozdíl proti v113](https://github.com/polachp/dovolena-thajsko-2026/compare/507cb42...eaa8f74)

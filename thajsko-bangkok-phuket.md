@@ -208,11 +208,11 @@ Pevné jsou jen dva body: rezervace plovoucího bungalovu na Cheow Lan a odlet z
 
 Pomalý rozjezd po letu: chrámy po ránu, odpoledne pauza, večer street food. Bydlíte ve starém městě u metra Sam Yot.
 
-- **Wat Pho:** ležící Buddha a masáž hned první odpoledne.
-- **Wat Paknam:** obří Buddha a smaragdová skleněná stupa.
-- **Plavba po klongech:** soukromá loď kanály s Domem umělce.
-- **Wat Arun, Talat Noi a Yaowarat:** chrám u řeky a večerní street food.
-- **Lumphini Park a Zlatá hora:** ráno varani v parku, večer západ slunce z kopce.
+- **Wat Pho:** ležící Buddha a masáž hned první odpoledne. [mapa](https://www.google.com/maps/search/?api=1&query=13.7465%2C100.4933)
+- **Wat Paknam:** obří Buddha a smaragdová skleněná stupa. [mapa](https://www.google.com/maps/search/?api=1&query=13.7217%2C100.4703)
+- **Plavba po klongech:** soukromá loď kanály s Domem umělce. [mapa: sraz](https://www.google.com/maps/search/?api=1&query=13.7246%2C100.4647)
+- **Wat Arun, Talat Noi a Yaowarat:** chrám u řeky a večerní street food. [mapa: Wat Arun](https://www.google.com/maps/search/?api=1&query=13.7437%2C100.4889) [mapa: Talat Noi](https://www.google.com/maps/search/?api=1&query=13.7314%2C100.5136) [mapa: Yaowarat](https://www.google.com/maps/search/?api=1&query=13.7411%2C100.5083)
+- **Lumphini Park a Zlatá hora:** ráno varani v parku, večer západ slunce z kopce. [mapa: Lumphini Park](https://www.google.com/maps/search/?api=1&query=13.7306%2C100.5417) [mapa: Zlatá hora](https://www.google.com/maps/search/?api=1&query=13.7539%2C100.5070)
 
 #### Program po dnech
 
@@ -286,15 +286,15 @@ Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen ori
 
 Národní park mezi vápencovými horami a mořem a odpoledne divocí sloni v Kui Buri. Veřejná doprava sem nejezdí, proto auto z Hua Hin. Čtvrtý den je volný, na odpočinek nebo výlet autem do Prachuap Khiri Khan za opicemi.
 
-- **Forest Park v Pranburi (volitelně):** kilometrová lávka mangrovovým lesem, cestou z Hua Hin 30. 11., jen když bude čas.
-- **Mokřad Bueng Bua:** dřevěná lávka mezi lotosy, ptáky a varany.
-- **Jeskyně Phraya Nakhon:** královský pavilon, na který dopoledne svítí světlo otvorem ve stropu.
-- **Vyhlídka a chrám Khao Daeng:** výhled na hory a krevetí farmy, chrám pod skalami s opicemi.
-- **Plavba po kanálu Khao Daeng:** loď místních rybářů mezi mangrovy a vápencovými skalami, s ledňáčky a varany.
-- **Lávka v mangrovech u ředitelství parku:** asi 550 m po dřevěné lávce, často s hulmany.
-- **Hulmani:** opice s bílými kruhy kolem očí, u jeskyně Phraya Nakhon, na pláži Laem Sala a u lávky v mangrovech.
-- **Divocí sloni v Kui Buri:** odpolední safari pickupem s průvodcem, stáda i s mláďaty.
-- **Prachuap Khiri Khan (volitelně):** výlet autem k hulmanům na pláži Ao Manao a na chrámový kopec Khao Chong Krachok s makaky a výhledem na záliv.
+- **Forest Park v Pranburi (volitelně):** kilometrová lávka mangrovovým lesem, cestou z Hua Hin 30. 11., jen když bude čas. [mapa](https://www.google.com/maps/search/?api=1&query=12.4133%2C99.9856)
+- **Mokřad Bueng Bua:** dřevěná lávka mezi lotosy, ptáky a varany. [mapa](https://www.google.com/maps/search/?api=1&query=12.2441%2C99.9328)
+- **Jeskyně Phraya Nakhon:** královský pavilon, na který dopoledne svítí světlo otvorem ve stropu. [mapa: jeskyně](https://www.google.com/maps/search/?api=1&query=12.2060%2C100.0104) [mapa: Bang Pu, začátek stezky](https://www.google.com/maps/search/?api=1&query=12.2067%2C100.0095)
+- **Vyhlídka a chrám Khao Daeng:** výhled na hory a krevetí farmy, chrám pod skalami s opicemi. [mapa](https://www.google.com/maps/search/?api=1&query=12.1286%2C99.9537)
+- **Plavba po kanálu Khao Daeng:** loď místních rybářů mezi mangrovy a vápencovými skalami, s ledňáčky a varany. [mapa: molo u chrámu](https://www.google.com/maps/search/?api=1&query=12.1286%2C99.9537)
+- **Lávka v mangrovech u ředitelství parku:** asi 550 m po dřevěné lávce, často s hulmany. [mapa: ředitelství parku](https://www.google.com/maps/search/?api=1&query=Khao%20Sam%20Roi%20Yot%20National%20Park%20Headquarters)
+- **Hulmani:** opice s bílými kruhy kolem očí, u jeskyně Phraya Nakhon, na pláži Laem Sala a u lávky v mangrovech. [mapa: Laem Sala](https://www.google.com/maps/search/?api=1&query=12.2036%2C100.0139) [mapa: ředitelství parku](https://www.google.com/maps/search/?api=1&query=Khao%20Sam%20Roi%20Yot%20National%20Park%20Headquarters)
+- **Divocí sloni v Kui Buri:** odpolední safari pickupem s průvodcem, stáda i s mláďaty. [mapa](https://www.google.com/maps/search/?api=1&query=12.1385%2C99.6467)
+- **Prachuap Khiri Khan (volitelně):** výlet autem k hulmanům na pláži Ao Manao a na chrámový kopec Khao Chong Krachok s makaky a výhledem na záliv. [mapa: Ao Manao](https://www.google.com/maps/search/?api=1&query=11.7750%2C99.8056) [mapa: Khao Chong Krachok](https://www.google.com/maps/search/?api=1&query=11.8165%2C99.7981) [mapa: promenáda](https://www.google.com/maps/search/?api=1&query=11.8170%2C99.8000)
 
 #### Program po dnech
 
@@ -382,12 +382,12 @@ Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen ori
 
 Večer v horkých pramenech v Ranongu a pak tři dny lenošení na klidném ostrově bez velkých hotelů. Žádná památka, jen pláže a toulání po ostrově.
 
-- **Most s jeleny v Chumphonu (volitelně):** cestou 4. 12. visutý most přes nádrž Nong Yai, kde se krmí jeleni, k tomu staré parní lokomotivy na nádraží a místní banány.
-- **Horké prameny Raksa Warin:** večerní koupání po dni na cestě.
-- **Ao Yai (Long Beach):** 3 km dlouhá, většinu dní skoro prázdná pláž, nejlepší západ slunce.
-- **Ao Khao Kwai a Hin Talu:** nejčistší voda na ostrově a skalní oblouky.
-- **Ao Kwang Peeb:** malá skrytá zátoka u džungle.
-- **Kajak v mangrovech:** klidné pádlování bez průvodce v mangrovech kousek od ubytování, ptáci a s trochou štěstí opice.
+- **Most s jeleny v Chumphonu (volitelně):** cestou 4. 12. visutý most přes nádrž Nong Yai, kde se krmí jeleni, k tomu staré parní lokomotivy na nádraží a místní banány. [mapa](https://www.google.com/maps/search/?api=1&query=10.5475%2C99.1967)
+- **Horké prameny Raksa Warin:** večerní koupání po dni na cestě. [mapa](https://www.google.com/maps/search/?api=1&query=9.9586%2C98.6500)
+- **Ao Yai (Long Beach):** 3 km dlouhá, většinu dní skoro prázdná pláž, nejlepší západ slunce. [mapa](https://www.google.com/maps/search/?api=1&query=9.7237%2C98.3929)
+- **Ao Khao Kwai a Hin Talu:** nejčistší voda na ostrově a skalní oblouky. [mapa: Ao Khao Kwai](https://www.google.com/maps/search/?api=1&query=9.7634%2C98.4080) [mapa: Hin Talu](https://www.google.com/maps/search/?api=1&query=9.7467%2C98.4053)
+- **Ao Kwang Peeb:** malá skrytá zátoka u džungle. [mapa](https://www.google.com/maps/search/?api=1&query=9.7703%2C98.4109)
+- **Kajak v mangrovech:** klidné pádlování bez průvodce v mangrovech kousek od ubytování, ptáci a s trochou štěstí opice. [mapa](https://www.google.com/maps/search/?api=1&query=9.7440%2C98.4045)
 - **Zářící plankton:** v prosinci ho jeden průvodce viděl při brodění u Ao Khao Kwai, záruka žádná.
 - **Šnorchlování na okolních ostrovech (volitelně):** výlet lodí na ostrůvky Koh Kam, Koh Khang Kao a Koh Yee Pun, když vás lenošení přestane bavit.
 
@@ -475,13 +475,13 @@ Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen ori
 
 Deštný prales a jezero mezi vápencovými skalami. Základna je vesnice u ředitelství parku, noc 11.–12. 12. strávíte přímo na jezeře.
 
-- **Jezero Cheow Lan:** noc 11.–12. 12. v plovoucím domku Smiley, ranní kajak v mlze a zpěv gibonů.
-- **Stezky u ředitelství parku:** několik kilometrů pralesem, jdou bez průvodce.
-- **Řeka Sok:** tubing, kánoe nebo vor.
-- **Vodopád Than Sawan (volitelně):** celodenní túra s průvodcem.
-- **Čtyřkolky (volitelně):** 1,5 až 2 hodiny jízdy džunglí s průvodcem, odvoz z ubytování zdarma, od 1 500 THB na osobu.
-- **Sloní útočiště (volitelně):** krátká návštěva útočiště pro slony ve vesnici Khlong Sok, objednání přes WhatsApp nebo přes ubytování.
-- **Noční safari (volitelně):** hodně pavouků, rozhodnout až na místě (sekce Šnorchlování a noční safari).
+- **Jezero Cheow Lan:** noc 11.–12. 12. v plovoucím domku Smiley, ranní kajak v mlze a zpěv gibonů. [mapa: jezero](https://www.google.com/maps/search/?api=1&query=8.9767%2C98.8044) [mapa: molo Ratchaprapha](https://www.google.com/maps/search/?api=1&query=8.9771%2C98.8204)
+- **Stezky u ředitelství parku:** několik kilometrů pralesem, jdou bez průvodce. [mapa](https://www.google.com/maps/search/?api=1&query=8.9165%2C98.5281)
+- **Řeka Sok:** tubing, kánoe nebo vor. [mapa](https://www.google.com/maps/search/?api=1&query=8.9165%2C98.5281)
+- **Vodopád Than Sawan (volitelně):** celodenní túra s průvodcem. [mapa](https://www.google.com/maps/search/?api=1&query=8.96678%2C98.54116)
+- **Čtyřkolky (volitelně):** 1,5 až 2 hodiny jízdy džunglí s průvodcem, odvoz z ubytování zdarma, od 1 500 THB na osobu. [mapa](https://www.google.com/maps/search/?api=1&query=8.8923%2C98.5529)
+- **Sloní útočiště (volitelně):** krátká návštěva útočiště pro slony ve vesnici Khlong Sok, objednání přes WhatsApp nebo přes ubytování. [mapa](https://www.google.com/maps/search/?api=1&query=8.8919%2C98.5329)
+- **Noční safari (volitelně):** hodně pavouků, rozhodnout až na místě (sekce Šnorchlování a noční safari). [mapa: ředitelství parku](https://www.google.com/maps/search/?api=1&query=8.9165%2C98.5281)
 
 #### Noc na jezeře (Pá 11. až so 12. 12.)
 
@@ -598,9 +598,9 @@ Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen ori
 
 Základna u pláže Klong Muang, mimo rušné letovisko Ao Nang, a jeden celý den na výšlap na Dragon Crest. So 12. 12. příjezd z Khao Sok, ne 13. 12. Dragon Crest, po 14. 12. ráno loď na Koh Yao Noi.
 
-- **Dragon Crest (Khao Ngon Nak):** výšlap pralesem na vyhlídkovou skálu ve výšce 565 m.
-- **Pláž Klong Muang:** pláž do 100 m od ubytování, kvalita koupání v prosinci neověřená.
-- **Tiger Cave Temple, Wat Tham Suea (volitelně):** lesní klášter, kde mniši bydlí v chýších a jeskyních v pralese, a 1 237 schodů ke zlatému Buddhovi s výhledem.
+- **Dragon Crest (Khao Ngon Nak):** výšlap pralesem na vyhlídkovou skálu ve výšce 565 m. [mapa](https://www.google.com/maps/search/?api=1&query=8.0992%2C98.7484)
+- **Pláž Klong Muang:** pláž do 100 m od ubytování, kvalita koupání v prosinci neověřená. [mapa](https://www.google.com/maps/search/?api=1&query=8.0529%2C98.7531)
+- **Tiger Cave Temple, Wat Tham Suea (volitelně):** lesní klášter, kde mniši bydlí v chýších a jeskyních v pralese, a 1 237 schodů ke zlatému Buddhovi s výhledem. [mapa](https://www.google.com/maps/search/?api=1&query=8.1240%2C98.9252)
 
 #### Program po dnech
 
@@ -649,12 +649,12 @@ Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen ori
 
 Nejpomalejší místo trasy: rýžová pole, minimum aut, rybářské vesnice a výhled na skály v zálivu Phang Nga. Čtyři noci u moře na východním pobřeží, příjezd lodí z Nopparat Thara po 14. 12.
 
-- **Kajak na Koh Nok s vyhlídkou (celý den):** kajak si půjčíte u Pasai a pádlujete sami, bez průvodce. Na ostrově je vyhlídka, výstup je podle recenzí strmý po laně.
-- **Loď na Koh Hong (celý den):** longtail na skalnatý ostrov s vyhlídkou a šnorchlováním, případně s dalšími malými ostrůvky u Hongu (třeba Lao Lading).
-- **Den na skútru:** rýžová pole na západě (restaurace NAMM NATAWN, kavárna s vyhlídkou nad poli), zastávky podle nálady a večer rybářská vesnice Tha Ton Do.
+- **Kajak na Koh Nok s vyhlídkou (celý den):** kajak si půjčíte u Pasai a pádlujete sami, bez průvodce. Na ostrově je vyhlídka, výstup je podle recenzí strmý po laně. [mapa: Koh Nok](https://www.google.com/maps/search/?api=1&query=8.0802%2C98.6269) [mapa: pláž Pasai](https://www.google.com/maps/search/?api=1&query=8.1001%2C98.6199)
+- **Loď na Koh Hong (celý den):** longtail na skalnatý ostrov s vyhlídkou a šnorchlováním, případně s dalšími malými ostrůvky u Hongu (třeba Lao Lading). [mapa](https://www.google.com/maps/search/?api=1&query=8.0794%2C98.6810)
+- **Den na skútru:** rýžová pole na západě (restaurace NAMM NATAWN, kavárna s vyhlídkou nad poli), zastávky podle nálady a večer rybářská vesnice Tha Ton Do. [mapa: NAMM NATAWN](https://www.google.com/maps/search/?api=1&query=8.1323%2C98.5958) [mapa: kavárna nad poli](https://www.google.com/maps/search/?api=1&query=8.1243%2C98.5959) [mapa: Tha Ton Do](https://www.google.com/maps/search/?api=1&query=8.1414%2C98.5981)
 - **Pláže (odpoledne):** válení u moře při přílivu a procházky po skalách u Klong Jark.
-- **Východ slunce na Tha Khao (volitelně):** při odlivu se dá po písečném prahu dojít k malému ostrůvku.
-- **Vyhlídka Hornbill (volitelně):** nad Tha Khao, u ní je skrytá písečná pláž.
+- **Východ slunce na Tha Khao (volitelně):** při odlivu se dá po písečném prahu dojít k malému ostrůvku. [mapa](https://www.google.com/maps/search/?api=1&query=8.1300%2C98.6223)
+- **Vyhlídka Hornbill (volitelně):** nad Tha Khao, u ní je skrytá písečná pláž. [mapa](https://www.google.com/maps/search/?api=1&query=8.1360%2C98.6279)
 - **Kajak na Kudu (volitelně):** půldenní a jednoduché, ale bez laguny a bez vyhlídky.
 - **Mangrovy na Koh Yao Yai (volitelně):** výlet s průvodcem.
 - **Masáž a den bez programu (volitelně):** masáže jsou kousek od ubytování, jeden den klidně jen pláž.
@@ -748,11 +748,11 @@ Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen ori
 
 Poslední noc v klidné vesnici Nai Yang na severu Phuketu, pár minut od letiště. Program je nabídka možností, jen trh Nai Yang Fresh Market je povinný bod. V sobotu 19. 12. odlétáte ve 21:00 a den si poskládáte na místě. Noc na Phuketu je zároveň pojistka: lodě se za špatného počasí ruší.
 
-- **Nai Yang:** vesnice u klidné pláže s malými restauracemi přímo na písku a západy slunce, voda je mělká.
-- **Trh Nai Yang Fresh Market:** malý místní trh s jídlem a drobnostmi, podle Google Maps denně 16:00–19:00 (neověřeno).
-- **Letadla nad pláží (volitelně):** velká letadla přistávají nízko nad pláží u letiště, na koukání a procházku, ne na koupání.
-- **Procházky po plážích (volitelně):** lehké trasy po písku mezi plážemi Mai Khao, Nai Yang a Nai Thon, asi 4 až 6 km.
-- **Sloní lávka Observe (volitelně):** lávka bez schodů v Sakhu, slony pozorujete z plošin, bez koupání a dotyků, nerezervováno.
+- **Nai Yang:** vesnice u klidné pláže s malými restauracemi přímo na písku a západy slunce, voda je mělká. [mapa](https://www.google.com/maps/search/?api=1&query=8.0898%2C98.2974)
+- **Trh Nai Yang Fresh Market:** malý místní trh s jídlem a drobnostmi, podle Google Maps denně 16:00–19:00 (neověřeno). [mapa](https://www.google.com/maps/search/?api=1&query=8.0941%2C98.3037)
+- **Letadla nad pláží (volitelně):** velká letadla přistávají nízko nad pláží u letiště, na koukání a procházku, ne na koupání. [mapa](https://www.google.com/maps/search/?api=1&query=8.1204%2C98.3015)
+- **Procházky po plážích (volitelně):** lehké trasy po písku mezi plážemi Mai Khao, Nai Yang a Nai Thon, asi 4 až 6 km. [mapa: Mai Khao](https://www.google.com/maps/search/?api=1&query=8.1204%2C98.3015) [mapa: Nai Yang](https://www.google.com/maps/search/?api=1&query=8.0898%2C98.2974) [mapa: Nai Thon](https://www.google.com/maps/search/?api=1&query=8.0580%2C98.2778)
+- **Sloní lávka Observe (volitelně):** lávka bez schodů v Sakhu, slony pozorujete z plošin, bez koupání a dotyků, nerezervováno. [mapa](https://www.google.com/maps/search/?api=1&query=8.0591%2C98.3072)
 
 #### Program (možnosti, vybere se na místě)
 

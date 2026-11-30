@@ -311,6 +311,9 @@ article ul.see .lbl{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px
 article .opt{font-family:var(--display);font-size:13px;font-weight:600;color:var(--saffron-text);margin-left:8px;white-space:nowrap}
 article ul.see .opt{margin-left:0}
 article ul.see .txt{display:block}
+article ul.see .mapy{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+article ul.see a.pin{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 8px;border:1px solid var(--line);border-radius:999px;font-family:var(--display);font-size:13px;font-weight:600;line-height:1.4;color:var(--accent);text-decoration:none;background:var(--bg)}
+article ul.see a.pin::before{content:"";width:8px;height:8px;border:2px solid currentColor;border-radius:50% 50% 50% 0;transform:rotate(-45deg);margin-top:-2px;box-sizing:content-box}
 article li::marker{color:var(--accent)}
 /* checkboxy v seznamu (Markdown - [ ] a - [x]), hotové body přeškrtnuté */
 article li:has(>input[type=checkbox]){list-style:none;position:relative}
@@ -540,10 +543,10 @@ body.na-dnes header.top .odpocet{display:none}
   tik(); timer=setInterval(tik,10000);
 })();
 </script>
-<script src="../../verze.js?v=06dcf840"></script>
-<script src="../../varianty.js?v=06dcf840"></script>
+<script src="../../verze.js?v=3a1efcc3"></script>
+<script src="../../varianty.js?v=3a1efcc3"></script>
 <script src="../../vendor/marked.min.js"></script>
-<script src="thajsko-obsah.js?v=06dcf840"></script>
+<script src="thajsko-obsah.js?v=3a1efcc3"></script>
 <script>
 (function(){
   var main=document.getElementById('main');
@@ -1264,6 +1267,19 @@ body.na-dnes header.top .odpocet{display:none}
       while(st.nextSibling) t.appendChild(st.nextSibling);
       if(t.firstChild&&t.firstChild.nodeType===3) t.firstChild.nodeValue=t.firstChild.nodeValue.replace(/^\s+/,'');
       x.appendChild(t);
+      // odkazy [mapa](...) a [mapa: název](...) do Google Maps jako tlačítka pod textem (od v115)
+      var ma=[].filter.call(t.querySelectorAll('a'),function(a){return /^mapa\b/i.test(a.textContent.trim())&&(a.getAttribute('href')||'').indexOf(GMAPS)===0});
+      if(ma.length){
+        var r=document.createElement('span'); r.className='mapy';
+        ma.forEach(function(a){
+          var m2=a.textContent.trim().match(/^mapa\s*:\s*(.+)$/i);
+          a.textContent=m2?m2[1]:'Mapa'; a.className='pin'; a.target='_blank'; a.rel='noopener';
+          a.setAttribute('aria-label','Otevřít v Google Maps: '+(m2?m2[1]:st.firstChild.nodeValue));
+          r.appendChild(a);
+        });
+        t.normalize(); if(t.lastChild&&t.lastChild.nodeType===3) t.lastChild.nodeValue=t.lastChild.nodeValue.replace(/\s+$/,'');
+        x.appendChild(r);
+      }
     });
   }
   // ---- termíny zrušení zdarma: přepínač thajský/český čas a sloupec Zbývá (od v65) ----
