@@ -2,6 +2,13 @@
 
 Itinerář Thajsko, aktuálně směr Bangkok → Phuket. Nejnovější verze nahoře.
 
+## v116: Khao Sok: zůstává Bingo Hostel (4. 12. 2026)
+
+[web](https://polachp.github.io/dovolena-thajsko-2026/verze/v116/) · [Markdown](verze/v116/thajsko-bangkok-phuket.md) · [rozdíl proti v115](https://github.com/polachp/dovolena-thajsko-2026/compare/a6d8b34...43cc963)
+
+- Little wild house v Khao Sok je zrušený, na 8.–11. 12. zůstává Bingo Hostel Khao Sok. Dvojí rezervace je v sekci Co se ještě dořeší odškrtnutá.
+- Little wild house je pryč z fáze 4, z mapy, ze Záchytných bodů a z tabulky termínů zrušení.
+
 ## v115: Odkazy do map u bodů co uvidíte (30. 11. 2026)
 
 [web](https://polachp.github.io/dovolena-thajsko-2026/verze/v115/) · [Markdown](verze/v115/thajsko-bangkok-phuket.md) · [rozdíl proti v114](https://github.com/polachp/dovolena-thajsko-2026/compare/eaa8f74...a6d8b34)

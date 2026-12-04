@@ -1448,5 +1448,16 @@ window.THAJSKO_VERZE = [
     ],
     "commit": "a6d8b34",
     "md": "thajsko-bangkok-phuket.md"
+  },
+  {
+    "id": "v116",
+    "datum": "4. 12. 2026",
+    "nazev": "Khao Sok: zůstává Bingo Hostel",
+    "zmeny": [
+      "Little wild house v Khao Sok je zrušený, na 8.–11. 12. zůstává Bingo Hostel Khao Sok. Dvojí rezervace je v sekci Co se ještě dořeší odškrtnutá.",
+      "Little wild house je pryč z fáze 4, z mapy, ze Záchytných bodů a z tabulky termínů zrušení."
+    ],
+    "commit": "43cc963",
+    "md": "thajsko-bangkok-phuket.md"
   }
 ];
