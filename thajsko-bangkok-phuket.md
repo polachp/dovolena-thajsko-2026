@@ -13,11 +13,11 @@ Nejdřív úkoly před odletem, pak body podle fází. Hotové body jsou odškrt
 - [ ] **Sloní útočiště v Khao Sok (fáze 4, volitelně):** Khao Sok Elephant Sanctuary ve vesnici Khlong Sok. Zdroje si odporují v tom, jestli program zahrnuje koupání a dotyky, cena není známá. Před rezervací se zeptat přímo (koupání a dotyky, velikost skupiny, cena, volný termín 9.–10. 12.).
 - [ ] **Krabi (fáze 5):** jak se 13. 12. dostat na Dragon Crest (skútr z Ao Nang, nebo taxi), se domluví s hostitelem Vacation House.
 - [ ] **Program na Koh Yao Noi (fáze 6):** kajak na Koh Nok, loď na Koh Hong, den na skútru a rybářské vesnice jsou dohodnuté, ale neověřené: cena a půjčovny kajaků a lodi, jak náročná je vyhlídka na Nok a jaké restaurace v prosinci fungují.
-- [ ] **Dvojí rezervace na Koh Yao Noi (fáze 6):** noci 14.–18. 12. jsou zarezervované v Pyramid Bungalow (s klimatizací) i v Tabeak View Point (bez klimatizace). Jedno je potřeba zrušit, Pyramid zdarma do 6. 12. 23:59 thajského času (v Česku v 17:59), Tabeak zdarma do 14. 12. 18:00 thajského času (v Česku ve 12:00).
-- [ ] **Loď z Koh Yao Noi na Phuket (fáze 6):** časy a ceny jsou neověřené pro 18. 12. a provozovatelé je mění bez upozornění. Lístek koupit 2 až 3 dny předem (kolem 15. až 16. 12.), až je vidět předpověď moře. Chybí ověřit, které molo (Manoh, nebo Laem Sai) je blíž k ubytování.
+- [ ] **Loď z Koh Yao Noi na Phuket (fáze 6):** časy a ceny jsou neověřené pro 18. 12. a provozovatelé je mění bez upozornění. Lístek koupit 2 až 3 dny předem (kolem 15. až 16. 12.), až je vidět předpověď moře. Ubytování je od obou mol daleko (vzdušnou čarou asi 6 km), na molo taxi nebo songthaew, odvoz se dá zkusit domluvit s hostitelkou (neověřeno).
 - [ ] **Fáze 7 (Nai Yang):** program je nabídka možností (jen trh je povinný bod), nic z něj není rezervované. Nedořešené: sloní lávka Observe v Sakhu (cena, délka, časy a storno jsou neznámé, rezervace přes web provozovatele), hodiny trhu Nai Yang Fresh Market (Google Maps uvádí denně 16:00–19:00, jiné zdroje jen vybrané dny), vzdálenost Wattana Bungalow od pláže a od trhu po cestě (vzdušnou čarou podle bodů na mapě asi 750 m a asi 1 km) a jestli hostitel po odhlášení do 12:00 uschová zavazadla (odlet je ve 21:00). Wattana Bungalow jde zrušit zdarma do 16. 12. 23:59 thajského času (v Česku v 17:59), tedy ve stejné době, kdy se podle předpovědi moře kupuje lístek na loď.
 - [ ] **Ubytování:** Všechny noci jsou rezervované, noc 11.–12. 12. je na jezeře Cheow Lan se Smiley (fáze 4). Do kdy jde které ubytování zrušit zdarma, je seřazené v tabulce v záložce Ubytování, termíny.
 - [ ] **Rozpočet:** sekce Orientační rozpočet zatím nepřepočítává změny trasy od verze 21 a obsahuje položky, které už v plánu nejsou. Berte ho jako horní odhad.
+- [x] **Ubytování na Koh Yao Noi (fáze 6):** vyřešeno 4. 12., Pyramid Bungalow i Tabeak View Point jsou zrušené, na 14.–18. 12. je zarezervovaný Kanitta Homestay u Tha Khao.
 - [x] **Dvojí rezervace v Khao Sok (fáze 4):** vyřešeno 4. 12., Little wild house je zrušený, na 8.–11. 12. zůstává Bingo Hostel Khao Sok.
 - [x] **Cestovní pojištění:** sjednané (sekce Předodletový checklist).
 - [x] **Vlak a auto na začátku trasy (fáze 1 a 2):** do Hua Hin 30. 11. je koupená dodávka Vivatrip (fáze 1). Jízdenky na vlak 4. 12. (Hua Hin → Chumphon) jsou koupené (fáze 2), před odletem je vytiskněte. Auto v Hua Hin na 30. 11. až 4. 12. je zarezervované a zaplacené (fáze 2), připojištění PLDW se kupuje až na pobočce.
@@ -136,15 +136,14 @@ Každý řádek má odkaz, který bod otevře v Google Maps, a body si před ces
 | 5 | Ao Nang, molo Nopparat Thara | [Nopparat Thara Pier](https://www.google.com/maps/search/?api=1&query=Nopparat%20Thara%20Pier%20Krabi) | Rychlé lodě na Koh Yao Noi (do mola Manoh), od Tub Kaek asi 25 minut |
 | 6 | Koh Yao Noi, molo Manoh | [8.0979, 98.5879](https://www.google.com/maps/search/?api=1&query=8.0979%2C98.5879) | Hlavní přístav rychlých lodí z Krabi a Phuketu |
 | 6 | Koh Yao Noi, molo Laem Sai | [Laem Sai Pier](https://www.google.com/maps/search/?api=1&query=Laem%20Sai%20Pier%20Koh%20Yao%20Noi) | Druhé molo, přímá loď Koh Yao Sun Smile na Bang Rong (neověřeno) |
-| 6 | Koh Yao Noi, Pyramid Bungalow | [8.1068, 98.6225](https://www.google.com/maps/search/?api=1&query=8.1068%2C98.6225) | Rezervované ubytování 14.–18. 12., s klimatizací |
-| 6 | Koh Yao Noi, Tabeak View Point | [8.1087, 98.6206](https://www.google.com/maps/search/?api=1&query=8.1087%2C98.6206) | Druhá rezervace na stejné noci, bez klimatizace, jedno ubytování zrušit |
+| 6 | Koh Yao Noi, Kanitta Homestay (Ban Bang Chak, u Tha Khao) | [8.1382, 98.6259](https://www.google.com/maps/search/?api=1&query=8.1382%2C98.6259) | Potvrzeno 14.–18. 12., rezervováno přes Booking.com, check-in 14:00–19:00 |
 | 6 | Koh Yao Noi, pláž Pasai | [8.1001, 98.6199](https://www.google.com/maps/search/?api=1&query=8.1001%2C98.6199) | Odtud se půjčují kajaky na Koh Nok, koupání při přílivu |
 | 6 | Koh Yao Noi, pláž Tha Khao | [8.1300, 98.6223](https://www.google.com/maps/search/?api=1&query=8.1300%2C98.6223) | Východ slunce, při odlivu písečný práh k ostrůvku |
 | 6 | Koh Nok, ostrov a vyhlídka | [8.0802, 98.6269](https://www.google.com/maps/search/?api=1&query=8.0802%2C98.6269) | Kajakem asi 40 minut z Pasai, výstup na vyhlídku strmý po laně (neověřeno) |
 | 6 | Koh Hong, Phang Nga Bay | [Koh Hong](https://www.google.com/maps/search/?api=1&query=Koh%20Hong,%20Phang%20Nga%20Bay) | Celodenní výlet longtailem, vyhlídka a šnorchlování (neověřeno) |
 | 6 | Koh Yao Noi, NAMM NATAWN (หนำ นาทอน) | [8.1323, 98.5958](https://www.google.com/maps/search/?api=1&query=8.1323%2C98.5958) | Restaurace uprostřed rýžových polí na západě, podle Google Maps 10:30–18:30 (neověřeno) |
 | 6 | Koh Yao Noi, Viewpoint on Ricefields and Ocean | [8.1243, 98.5959](https://www.google.com/maps/search/?api=1&query=8.1243%2C98.5959) | Kavárna s vyhlídkovými plošinami nad poli, ve středu zavřeno (neověřeno) |
-| 6 | Koh Yao Noi, Rice Paddy Restaurant | [8.1045, 98.6226](https://www.google.com/maps/search/?api=1&query=8.1045%2C98.6226) | Restaurace u Pasai, asi 300 m od Pyramid Bungalow, v pondělí zavřeno (neověřeno) |
+| 6 | Koh Yao Noi, Rice Paddy Restaurant | [8.1045, 98.6226](https://www.google.com/maps/search/?api=1&query=8.1045%2C98.6226) | Restaurace u Pasai, v pondělí zavřeno (neověřeno) |
 | 6 | Koh Yao Noi, Tha Ton Do | [Tha Ton Do](https://www.google.com/maps/search/?api=1&query=Tha%20Ton%20Do%20Pier%20Koh%20Yao%20Noi) | Rybářská vesnice na západě, molo u mangrovů a západ slunce (neověřeno) |
 | 7 | Phuket, molo Bang Rong | [8.0496, 98.4159](https://www.google.com/maps/search/?api=1&query=8.0496%2C98.4159) | Nejvytíženější molo pro lodě na Koh Yao Noi, sem přijíždí lodě z Manoh i z Laem Sai |
 | 7 | Nai Yang, ubytování Wattana Bungalow | [Wattana Bungalow](https://www.google.com/maps/search/?api=1&query=Wattana%20Bungalow%20Nai%20Yang%20Phuket) | Potvrzeno 18.–19. 12., rezervováno přes Booking.com, check-in od 14:00, check-out do 12:00 |
@@ -643,7 +642,7 @@ Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen ori
 
 ### Fáze 6: Pomalý ostrov Koh Yao Noi (4 noci, 14.–18. 12.)
 
-Nejpomalejší místo trasy: rýžová pole, minimum aut, rybářské vesnice a výhled na skály v zálivu Phang Nga. Čtyři noci u moře na východním pobřeží, příjezd lodí z Nopparat Thara po 14. 12.
+Nejpomalejší místo trasy: rýžová pole, minimum aut, rybářské vesnice a výhled na skály v zálivu Phang Nga. Čtyři noci v klidné rybářské vesnici u pláže Tha Khao na severovýchodě ostrova, příjezd lodí z Nopparat Thara po 14. 12.
 
 - **Kajak na Koh Nok s vyhlídkou (celý den):** kajak si půjčíte u Pasai a pádlujete sami, bez průvodce. Na ostrově je vyhlídka, výstup je podle recenzí strmý po laně. [mapa: Koh Nok](https://www.google.com/maps/search/?api=1&query=8.0802%2C98.6269) [mapa: pláž Pasai](https://www.google.com/maps/search/?api=1&query=8.1001%2C98.6199)
 - **Loď na Koh Hong (celý den):** longtail na skalnatý ostrov s vyhlídkou a šnorchlováním, případně s dalšími malými ostrůvky u Hongu (třeba Lao Lading). [mapa](https://www.google.com/maps/search/?api=1&query=8.0794%2C98.6810)
@@ -653,13 +652,13 @@ Nejpomalejší místo trasy: rýžová pole, minimum aut, rybářské vesnice a 
 - **Vyhlídka Hornbill (volitelně):** nad Tha Khao, u ní je skrytá písečná pláž. [mapa](https://www.google.com/maps/search/?api=1&query=8.1360%2C98.6279)
 - **Kajak na Kudu (volitelně):** půldenní a jednoduché, ale bez laguny a bez vyhlídky.
 - **Mangrovy na Koh Yao Yai (volitelně):** výlet s průvodcem.
-- **Masáž a den bez programu (volitelně):** masáže jsou kousek od ubytování, jeden den klidně jen pláž.
+- **Masáž a den bez programu (volitelně):** masáže jsou u Pasai, jeden den klidně jen pláž.
 
 Všechno kromě ubytování je neověřené. Zdroje jsou starší recenze a mapy, ceny a otevírací doby jsme nezjišťovali.
 
 #### Program po dnech
 
-- **Po 14. 12.:** příjezd lodí z Krabi, check-in v Pyramid Bungalow od 14:30 do 18:30. Hostitelce předem napište čas lodi. Večeře poblíž ubytování.
+- **Po 14. 12.:** příjezd lodí z Krabi, z mola taxi nebo songthaew do Kanitta Homestay, check-in 14:00–19:00. Hostitelce předem napište čas lodi. Večeře poblíž ubytování.
 - **Út 15. až čt 17. 12.:** tři plné dny. Kajak na Nok, loď na Koh Hong a den na skútru se do nich vejdou, pořadí podle počasí a přílivu. Pláže odpoledne.
 - **Pá 18. 12.:** rychlá loď na Phuket, nejlépe dopoledne nebo kolem poledne (viz Přesun dál).
 
@@ -673,35 +672,33 @@ Longtailem z ostrova na celý den: vyhlídka (Hong Island View Point podle Googl
 
 #### Po ostrově: skútr, rýžová pole a rybářské vesnice
 
-Kolo asi 200 THB na den, skútr 250–350 THB na den, songthaew 100–200 THB za osobu a jízdu. Veřejná doprava tu není. Skútr půjčuje i hostitelka v Pyramid Bungalow (asi 200–250 THB na den, neověřeno).
+Kolo asi 200 THB na den, skútr 250–350 THB na den, songthaew 100–200 THB za osobu a jízdu. Veřejná doprava tu není. Kanitta Homestay podle Booking.com půjčuje kola, jestli i skútr, neověřeno. Ubytování je v tiché vesnici a na Pasai a k molům je potřeba kolo, skútr nebo taxi.
 
 - **Rýžová pole:** na západě uprostřed ostrova. Restaurace NAMM NATAWN stojí přímo v polích (podle Google Maps denně 10:30–18:30). Kavárna Viewpoint on Ricefields and Ocean má vyhlídkové plošiny nad poli a je dobrá na pozorování ptáků (podle Google Maps 10:00–19:30, ve středu zavřeno, tedy ne 16. 12.). Otevírací doby jsou neověřené.
-- **Rybářské vesnice na západě:** Tha Ton Do s molem u mangrovů, rybářskými loděmi a domy na kůlech. Podle zdrojů tam je západ slunce a ryby k večeři u mola. Od ubytování asi 5 km vzdušnou čarou, odhadem 15 minut skútrem. Rýžová pole a Tha Ton Do leží vedle sebe v rozmezí asi 2 km, takže se dají projet jednou trasou. Při odlivu bývají mangrovy blátivé, vyrazte kolem přílivu. Které restaurace u mola fungují v prosinci, neověřeno.
+- **Rybářské vesnice na západě:** Tha Ton Do s molem u mangrovů, rybářskými loděmi a domy na kůlech. Podle zdrojů tam je západ slunce a ryby k večeři u mola. Od ubytování asi 3 km vzdušnou čarou, odhadem 10 minut skútrem. Rýžová pole a Tha Ton Do leží vedle sebe v rozmezí asi 2 km, takže se dají projet jednou trasou. Při odlivu bývají mangrovy blátivé, vyrazte kolem přílivu. Které restaurace u mola fungují v prosinci, neověřeno.
 
 #### Pláže, příliv a skály
 
 Koupat se dá hlavně při přílivu, při odlivu se odhalí široké plochy dna a pláže u Pasai a Tha Khao bývají blátivé. Podle předpovědi z jednoho webu (neověřeno, ověřte na Tide-forecast.com, sekce Seznam povinného vybavení) bude příliv 15. 12. kolem 14:12, 16. 12. kolem 15:01 a 17. 12. kolem 16:01, odliv ráno. Pláže jsou proto na odpoledne.
 
-- **Klong Jark:** pobřeží hned u ubytování, místy velké kameny, vezměte pevné sandály.
-- **Tha Khao:** široká, často skoro prázdná pláž, při odlivu písečný práh k malému ostrůvku, hodí se na východ slunce. Při odlivu bývá podle recenzí špinavá.
+- **Klong Jark:** pobřeží u Pasai (od ubytování asi 4 km), místy velké kameny, vezměte pevné sandály.
+- **Tha Khao:** asi 1 km od ubytování, široká, často skoro prázdná pláž, při odlivu písečný práh k malému ostrůvku, hodí se na východ slunce. Při odlivu bývá podle recenzí špinavá.
 - **Vyhlídka Hornbill (volitelně):** nad Tha Khao, u ní je skrytá písečná pláž ke koupání. Schody jsou nerovné, dostupnost v prosinci a doba cesty neověřené.
 
 #### Další volitelné zastávky
 
 - **Kajak na Kudu:** půldenní a jednoduchý, ale bez laguny a bez vyhlídky.
 - **Mangrovy na Koh Yao Yai:** výlet s průvodcem. Organizátor a cena neověřené. Kajaky bez průvodce v mangrovech máme na Koh Phayam (fáze 3).
-- **Masáž:** podle recenzí kousek od Pyramid Bungalow.
+- **Masáž:** podle recenzí u Pasai.
 - **Den bez programu:** slow tempo, klidně jen pláž a kokos.
 
 #### Ubytování
 
-Rezervováno: **Pyramid Bungalow** (Booking.com), 4 noci 14.–18. 12., dvoulůžkový pokoj s manželskou postelí a terasou, s klimatizací (podle Anežky). Check-in 14:30–18:30, check-out 5:00–11:00. Telefon +66 95 850 3349. Zrušit zdarma do 6. 12. 23:59 thajského času (v Česku v 17:59).
+Rezervováno: **Kanitta Homestay kohyaonoi** (Booking.com), 4 noci 14.–18. 12. Check-in 14:00–19:00, klíče na recepci. Check-out podle Skyscanneru do 11:00 (neověřeno). Snídaně se dá objednat. Zrušit zdarma do 11. 12. 23:59 thajského času (v Česku v 17:59). Datum odjezdu v potvrzení zatím nemáme, počítáme s odjezdem 18. 12. jako dřív.
 
-Poloha: východní pobřeží mezi Pasai a Klong Jark, u vody, restaurace a obchůdek do 2 minut pěšky, k pláži Pasai asi 700 m. Pasai je nejživější část ostrova, v prosinci (vysoká sezóna) může být plněji. Hlasitý hmyz v noci. Na večeři je asi 300 m od ubytování restaurace Rice Paddy (podle Google Maps 4,6 z 796 hodnocení, otevřeno úterý až neděle 12:00–22:00, v pondělí zavřeno, neověřeno).
+Poloha: vesnice Ban Bang Chak na severovýchodě ostrova, asi 1 km od pláže Tha Khao a asi 300 m od vyhlídky Hornbill (vzdušnou čarou podle bodu z mapy Booking.com). Malý homestay v místním stylu u vesnické nádrže a kanálu s loďkami rybářů, podle hostitelky jsou z ubytování vidět zoboroždi. Podle recenzí klidné a soukromé, pár restaurací a kaváren pěšky, na Pasai (asi 4 km) a do rušnějších částí ostrova kolo, skútr nebo taxi. Pyramid Bungalow a Tabeak View Point jsou zrušené.
 
-Druhá rezervace na stejné noci: **Tabeak View Point** (Booking.com), pokoj s oddělenými postelemi bez klimatizace, na svahu u Pasai s výhledem. Zrušit zdarma do 14. 12. 18:00 thajského času (v Česku ve 12:00). Jedno ze dvou ubytování je potřeba zrušit, rozhodnout nejpozději do 6. 12. v 17:59 českého času, protože Pyramid vyprší dřív.
-
-Zvažovaná klidnější alternativa: Namtok Bungalows u Tha Khao (v džungli u skoro prázdné pláže, ventilátor, klimatizace za příplatek, dál od restaurací), nezarezervováno. Západní pobřeží jsme vyřadili, protože tam nejsou pláže ke koupání.
+Západní pobřeží jsme vyřadili, protože tam nejsou pláže ke koupání.
 
 #### Přesun dál (Pá 18. 12., kolem poledne)
 
@@ -710,7 +707,7 @@ Rychlou lodí z Koh Yao Noi na molo Bang Rong na severovýchodě Phuketu, odtud 
 Dvě mola, ze kterých se dá jet:
 
 - **Molo Manoh** (hlavní přístav): rychlé lodě asi v 6:30, 9:00, 10:00, 11:30, 13:00, 14:30 a 16:00 (poslední), cesta asi 30 minut, 400 až 666 THB za osobu podle provozovatele. Dál Green Planet v 11:50 (asi 50 minut, 400 THB) a longtail v 8:00 (asi 1 hodina, 400 THB). Starší stránka jednoho hotelu uvádí poslední loď až v 16:40.
-- **Molo Laem Sai:** přímá loď Koh Yao Sun Smile asi v 6:15, 10:15, 12:45 a 14:45 (poslední), cesta asi 45 minut, 400 až 500 THB za osobu. V potvrzení Pyramid Bungalow je adresa Ban Laem Sai, na mapě se podívejte, které molo je k ubytování blíž (neověřeno).
+- **Molo Laem Sai:** přímá loď Koh Yao Sun Smile asi v 6:15, 10:15, 12:45 a 14:45 (poslední), cesta asi 45 minut, 400 až 500 THB za osobu. Od Kanitta Homestay jsou obě mola zhruba stejně daleko (vzdušnou čarou asi 6 km), na molo taxi nebo songthaew (neověřeno).
 
 Obě lodě končí na molu Bang Rong. Odtud taxi do Nai Yang asi 19 minut a kolem 13 až 16 USD za auto (podle Rome2rio, neověřeno). Jestli u mola jezdí Grab nebo Bolt, je neověřené.
 
@@ -732,13 +729,12 @@ Z této tabulky se kreslí mapa nahoře na stránce fáze. Typ určuje barvu bod
 | Pláž Pasai | volitelně | 8.1001, 98.6199 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.1001%2C98.6199) |
 | Pláž Tha Khao | volitelně | 8.1300, 98.6223 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.1300%2C98.6223) |
 | Vyhlídka Hornbill nad Tha Khao, u ní skrytá pláž | volitelně | přibl. 8.1360, 98.6279 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.1360%2C98.6279) |
-| Pyramid Bungalow (ubytování 14.–18. 12., s klimatizací) | ubytování | 8.1068, 98.6225 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.1068%2C98.6225) |
-| Tabeak View Point (ubytování 14.–18. 12., bez klimatizace, druhá rezervace na stejné noci) | ubytování | 8.1087, 98.6206 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.1087%2C98.6206) |
+| Kanitta Homestay (ubytování 14.–18. 12.) | ubytování | 8.1382, 98.6259 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.1382%2C98.6259) |
 | Molo Manoh (lodě z Krabi a z Phuketu) | doprava | přibl. 8.0979, 98.5879 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.0979%2C98.5879) |
 | Molo Laem Sai (přímá loď Koh Yao Sun Smile na Bang Rong, neověřeno) | doprava | přibl. 8.0819, 98.6089 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.0819%2C98.6089) |
 | Molo Bang Rong na Phuketu (loď zpět 18. 12.) | doprava | 8.0496, 98.4159 | [Google Maps](https://www.google.com/maps/search/?api=1&query=8.0496%2C98.4159) |
 
-Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen orientační. Koh Hong je Koh Hong u Krabi, na který se jezdí longtailem z Koh Yao Noi, ne stejnojmenný ostrov v zálivu Phang Nga, kam jezdí lodě z Phuketu. Bod je podle čtyř zdrojů (údaj o ostrově, kotviště v průvodci plachtění a v námořní aplikaci), které se shodují do asi 400 m. Ostatní body jsou z tabulky Záchytné body pro Google Maps a jinde ověřené nejsou, polohu ostrova Koh Nok (jeden článek píše o kajaku od západního pobřeží) ověřte na místě. Molo Laem Sai je podle záznamu Laem Sai Pier v Google Maps (kód 3JJ5+QH6, kategorie přístaviště), který leží jen asi 2 m od bodu v tabulce, a shoduje se s ním i web s lodními spoji, takže polohu potvrzují dva zdroje. U mola Manoh se zdroje rozcházejí: web s lodními spoji ho klade asi 470 m od bodu v tabulce, ale záznam Manoh Pier v Google Maps (kód 4H8R+HR9) leží asi 2,1 km severněji. Ten záznam je veden jako cestovní kancelář, ne jako přístaviště, proto je bod v tabulce jen přibližný a polohu mola Manoh ověřte na místě. Tha Ton Do je podle kódu místa z Google Maps (4HRX+H6) a sedí s adresou 46/16 z průvodce, od ubytování Pyramid Bungalow vychází asi 5 km a od restaurace NAMM NATAWN asi 1 km, což odpovídá popisu fáze. Vyhlídka Hornbill je podle kódu místa z Google Maps (4JPH+C53) a leží asi 900 m od pláže Tha Khao, což sedí s popisem „nad Tha Khao“, z jiného zdroje ověřená není.
+Souřadnice s předponou přibl. jsou dohledané z veřejných zdrojů a jen orientační. Koh Hong je Koh Hong u Krabi, na který se jezdí longtailem z Koh Yao Noi, ne stejnojmenný ostrov v zálivu Phang Nga, kam jezdí lodě z Phuketu. Bod je podle čtyř zdrojů (údaj o ostrově, kotviště v průvodci plachtění a v námořní aplikaci), které se shodují do asi 400 m. Ostatní body jsou z tabulky Záchytné body pro Google Maps a jinde ověřené nejsou, polohu ostrova Koh Nok (jeden článek píše o kajaku od západního pobřeží) ověřte na místě. Molo Laem Sai je podle záznamu Laem Sai Pier v Google Maps (kód 3JJ5+QH6, kategorie přístaviště), který leží jen asi 2 m od bodu v tabulce, a shoduje se s ním i web s lodními spoji, takže polohu potvrzují dva zdroje. U mola Manoh se zdroje rozcházejí: web s lodními spoji ho klade asi 470 m od bodu v tabulce, ale záznam Manoh Pier v Google Maps (kód 4H8R+HR9) leží asi 2,1 km severněji. Ten záznam je veden jako cestovní kancelář, ne jako přístaviště, proto je bod v tabulce jen přibližný a polohu mola Manoh ověřte na místě. Tha Ton Do je podle kódu místa z Google Maps (4HRX+H6) a sedí s adresou 46/16 z průvodce, od ubytování Kanitta Homestay vychází asi 3 km a od restaurace NAMM NATAWN asi 1 km. Kanitta Homestay je podle bodu z mapy na stránce Booking.com (8.1382195, 98.6259469), z jiného zdroje ověřený není, adresa 8/4 Moo 4 sedí s vesnicí Ban Bang Chak. Vyhlídka Hornbill je podle kódu místa z Google Maps (4JPH+C53) a leží asi 900 m od pláže Tha Khao, což sedí s popisem „nad Tha Khao“, z jiného zdroje ověřená není.
 
 ### Fáze 7: Phuket, Nai Yang, pláže, letadla, trh a odlet (1 noc, 18.–19. 12.)
 
@@ -1063,7 +1059,7 @@ Rozpočet platí pro dva lidi na 22 nocí podle trasy s Koh Phayam a autem v Hua
 | Zážitky a vstupy | 23 200 | 37 200 | rozpis níže; úsporně bez Dragon Crest, půjčení kola nebo skútru a sloního útočiště, pohodlněji včetně nich |
 | Celkem | asi 66 850 (43 500 Kč) | asi 115 200 (74 900 Kč) | pro dva, bez letenek a pojištění |
 
-Součty zatím nepřepočítávají změnu ve verzi 21 (Krabi 2 noci, Noi 4 noci, kajaky na Koh Yao Noi místo Ao Thalane). Položky mimo plán v nich zůstávají, takže jde o horní odhad. Od verze 30 je noc v Nai Yang (Wattana Bungalow, 18.–19. 12.) vyčleněná zvlášť podle rezervace, 1 700 THB, což je nad původním rozpětím 650–1 500 THB za noc. Celkový odhad se tím zvýšil o asi 850 THB (asi 550 Kč) v úsporné variantě a o asi 200 THB (asi 130 Kč) v pohodlnější, protože horní hranice 1 500 THB za noc už počítala s dražšími pokoji. Z ostatních rezervovaných nocí vychází Tabeak View Point asi 1 100 THB, Vacation House asi 1 170 THB a Pyramid Bungalow asi 1 290 THB za noc.
+Součty zatím nepřepočítávají změnu ve verzi 21 (Krabi 2 noci, Noi 4 noci, kajaky na Koh Yao Noi místo Ao Thalane). Položky mimo plán v nich zůstávají, takže jde o horní odhad. Od verze 30 je noc v Nai Yang (Wattana Bungalow, 18.–19. 12.) vyčleněná zvlášť podle rezervace, 1 700 THB, což je nad původním rozpětím 650–1 500 THB za noc. Celkový odhad se tím zvýšil o asi 850 THB (asi 550 Kč) v úsporné variantě a o asi 200 THB (asi 130 Kč) v pohodlnější, protože horní hranice 1 500 THB za noc už počítala s dražšími pokoji. Z ostatních rezervovaných nocí vychází Vacation House asi 1 170 THB za noc, cenu Kanitta Homestay rozpočet zatím nemá.
 
 Pro srovnání: podle jednoho cestovního průvodce vychází úsporné cestování po Thajsku na 25–50 USD na den a pohodlnější na 60–120 USD.
 
@@ -1091,7 +1087,7 @@ Pro srovnání: podle jednoho cestovního průvodce vychází úsporné cestová
 | Dragon Crest | 200 THB na osobu | jen hotově |
 | Tha Pom Klong Song Nam (Krabi, volitelně) | vstup 50 THB na osobu | skútr nebo taxi z Krabi Town, mimo plán od v21 (varianty) |
 | Railay (volitelně) | 100 THB na osobu jedním směrem | loď z Ao Nang, lístek v kiosku, mimo plán od v21 (varianty) |
-| Koh Yao Noi: kolo, skútr, songthaew | asi 200 THB, 250–350 THB za den, 100–200 THB za jízdu | u Pyramid Bungalow asi 200–250 THB (neověřeno) |
+| Koh Yao Noi: kolo, skútr, songthaew | asi 200 THB, 250–350 THB za den, 100–200 THB za jízdu | Kanitta Homestay půjčuje kola, skútr neověřený |
 | Půldenní šnorchlovací výlet | pod 2 000 THB na osobu | včetně masky, šnorchlu a ploutví |
 | Etické sloní útočiště (volitelně) | 50–80 USD na osobu | typické rozpětí půldenního programu, mimo plán od v21 (varianty) |
 | Phuket: taxi z mola Bang Rong do Nai Yang | 13–16 USD za auto | Rome2rio, neověřeno, Grab nebo Bolt u mola neověřené |
@@ -1261,7 +1257,7 @@ Shrnutí pro náš odhad: Metal vyjde nejlevněji (asi 595 Kč), Plus asi 625 K�
 
 ## Do kdy zrušit ubytování zdarma
 
-Ubytování je seřazené podle pořadí na cestě. Sloupce Thajsko a Česko ukazují, do kdy jde ubytování zrušit zdarma, v thajském a v českém čase (v Thajsku je o 6 hodin víc, v Česku platí zimní čas). Na webu je vidět jeden z nich podle přepínače nad tabulkou, výchozí je thajský čas. Sloupec Zbývá ukazuje, kolik času do termínu zbývá od teď, a obnovuje se sám. U ubytování označených jako dvojí rezervace je potřeba zrušit jedno z dvojice (v Khao Sok se kryjí tři rezervace), viz sekce Co se ještě dořeší.
+Ubytování je seřazené podle pořadí na cestě. Sloupce Thajsko a Česko ukazují, do kdy jde ubytování zrušit zdarma, v thajském a v českém čase (v Thajsku je o 6 hodin víc, v Česku platí zimní čas). Na webu je vidět jeden z nich podle přepínače nad tabulkou, výchozí je thajský čas. Sloupec Zbývá ukazuje, kolik času do termínu zbývá od teď, a obnovuje se sám. Dvojí rezervace už žádné nejsou.
 
 | Ubytování (noci) | Thajsko | Česko |
 |---|---|---|
@@ -1271,8 +1267,7 @@ Ubytování je seřazené podle pořadí na cestě. Sloupce Thajsko a Česko uka
 | Flower Power Village, Koh Phayam (Agoda)<br>5.–8. 12. | pá&nbsp;27.&nbsp;11.<br>23:59 | pá&nbsp;27.&nbsp;11.<br>17:59 |
 | Bingo Hostel Khao Sok (Booking.com)<br>8.–11. 12. | ne&nbsp;6.&nbsp;12.<br>23:59 | ne&nbsp;6.&nbsp;12.<br>17:59 |
 | Vacation House, Krabi (Booking.com)<br>12.–14. 12. | pá&nbsp;4.&nbsp;12.<br>23:59 | pá&nbsp;4.&nbsp;12.<br>17:59 |
-| Pyramid Bungalow, Koh Yao Noi (Booking.com)<br>14.–18. 12., dvojí rezervace | ne&nbsp;6.&nbsp;12.<br>23:59 | ne&nbsp;6.&nbsp;12.<br>17:59 |
-| Tabeak View Point, Koh Yao Noi (Booking.com)<br>14.–18. 12., dvojí rezervace | po&nbsp;14.&nbsp;12.<br>18:00 | po&nbsp;14.&nbsp;12.<br>12:00 |
+| Kanitta Homestay, Koh Yao Noi (Booking.com)<br>14.–18. 12. | pá&nbsp;11.&nbsp;12.<br>23:59 | pá&nbsp;11.&nbsp;12.<br>17:59 |
 | Wattana Bungalow, Nai Yang (Booking.com)<br>18.–19. 12. | st&nbsp;16.&nbsp;12.<br>23:59 | st&nbsp;16.&nbsp;12.<br>17:59 |
 
 ## Místa na trase: Bangkok (fáze 1)

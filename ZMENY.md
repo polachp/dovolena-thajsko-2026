@@ -2,6 +2,14 @@
 
 Itinerář Thajsko, aktuálně směr Bangkok → Phuket. Nejnovější verze nahoře.
 
+## v117: Koh Yao Noi: Kanitta Homestay (4. 12. 2026)
+
+[web](https://polachp.github.io/dovolena-thajsko-2026/verze/v117/) · [Markdown](verze/v117/thajsko-bangkok-phuket.md) · [rozdíl proti v116](https://github.com/polachp/dovolena-thajsko-2026/compare/43cc963...a361ec7)
+
+- Na Koh Yao Noi jsou Pyramid Bungalow i Tabeak View Point zrušené, na 14.–18. 12. je zarezervovaný Kanitta Homestay ve vesnici Ban Bang Chak u pláže Tha Khao (Booking.com, check-in 14:00–19:00, zrušit zdarma do 11. 12. 23:59 thajského času). Dvojí rezervace je v sekci Co se ještě dořeší odškrtnutá.
+- Fáze 6: nový blok Ubytování, upravený popis, program 14. 12., vzdálenosti k plážím, k Tha Ton Do a k molům, mapa fáze a Záchytné body mají místo dvou starých ubytování Kanitta Homestay. Vypadla alternativa Namtok Bungalows.
+- Tabulka Do kdy zrušit ubytování zdarma má místo Pyramid a Tabeak řádek Kanitta Homestay, v Orientačním rozpočtu zmizely ceny zrušených ubytování.
+
 ## v116: Khao Sok: zůstává Bingo Hostel (4. 12. 2026)
 
 [web](https://polachp.github.io/dovolena-thajsko-2026/verze/v116/) · [Markdown](verze/v116/thajsko-bangkok-phuket.md) · [rozdíl proti v115](https://github.com/polachp/dovolena-thajsko-2026/compare/a6d8b34...43cc963)
