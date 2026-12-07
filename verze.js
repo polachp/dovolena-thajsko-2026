@@ -1471,5 +1471,20 @@ window.THAJSKO_VERZE = [
     ],
     "commit": "a361ec7",
     "md": "thajsko-bangkok-phuket.md"
+  },
+  {
+    "id": "v118",
+    "datum": "7. 12. 2026",
+    "nazev": "Koh Phayam o 2 noci déle, Krabi vyřazené",
+    "zmeny": [
+      "Koh Phayam má 5 nocí (5.–10. 12.), o dvě víc. Ubytování na noci 8.–10. 12. je domluvené na místě.",
+      "Khao Sok se posunul na 10.–14. 12., zůstávají 4 noci: první ve vesnici, noc 11.–12. 12. na jezeře se Smiley beze změny a po návratu z jezera ještě dvě noci ve vesnici. Bingo Hostel je zrušený, nové ubytování ve vesnici zatím zarezervované není.",
+      "Krabi (dřívější fáze 5, Dragon Crest, Tiger Cave Temple, Vacation House) je z trasy vyřazené a uložené v záložce Varianty. Trasa má 6 fází, Koh Yao Noi je fáze 5 a Phuket fáze 6, nocí je pořád 22.",
+      "Z Khao Sok se 14. 12. jede rovnou na Koh Yao Noi kombinovanou jízdenkou na minivan a rychlou loď (odjezd kolem 9:00, asi 3 až 5 hodin, asi 32 až 43 USD na osobu, neověřeno). Po noci na jezeře se 12. 12. vrací odvozem Smiley do vesnice, minivan do Ao Nang odpadá.",
+      "Co se ještě dořeší: nové body ubytování v Khao Sok, přesun z Koh Phayam 10. 12. (státní svátek), návrat z jezera do vesnice, jízdenka na Koh Yao Noi a zrušení Vacation House.",
+      "Upravené sekce Doprava, Záchytné body pro Google Maps, Do kdy zrušit ubytování zdarma, Předodletový checklist a Orientační rozpočet. Sekce Místa na trase: Krabi je přesunutá do varianty."
+    ],
+    "commit": "abc5002",
+    "md": "thajsko-bangkok-phuket.md"
   }
 ];

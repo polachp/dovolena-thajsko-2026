@@ -2,6 +2,17 @@
 
 Itinerář Thajsko, aktuálně směr Bangkok → Phuket. Nejnovější verze nahoře.
 
+## v118: Koh Phayam o 2 noci déle, Krabi vyřazené (7. 12. 2026)
+
+[web](https://polachp.github.io/dovolena-thajsko-2026/verze/v118/) · [Markdown](verze/v118/thajsko-bangkok-phuket.md) · [rozdíl proti v117](https://github.com/polachp/dovolena-thajsko-2026/compare/a361ec7...abc5002)
+
+- Koh Phayam má 5 nocí (5.–10. 12.), o dvě víc. Ubytování na noci 8.–10. 12. je domluvené na místě.
+- Khao Sok se posunul na 10.–14. 12., zůstávají 4 noci: první ve vesnici, noc 11.–12. 12. na jezeře se Smiley beze změny a po návratu z jezera ještě dvě noci ve vesnici. Bingo Hostel je zrušený, nové ubytování ve vesnici zatím zarezervované není.
+- Krabi (dřívější fáze 5, Dragon Crest, Tiger Cave Temple, Vacation House) je z trasy vyřazené a uložené v záložce Varianty. Trasa má 6 fází, Koh Yao Noi je fáze 5 a Phuket fáze 6, nocí je pořád 22.
+- Z Khao Sok se 14. 12. jede rovnou na Koh Yao Noi kombinovanou jízdenkou na minivan a rychlou loď (odjezd kolem 9:00, asi 3 až 5 hodin, asi 32 až 43 USD na osobu, neověřeno). Po noci na jezeře se 12. 12. vrací odvozem Smiley do vesnice, minivan do Ao Nang odpadá.
+- Co se ještě dořeší: nové body ubytování v Khao Sok, přesun z Koh Phayam 10. 12. (státní svátek), návrat z jezera do vesnice, jízdenka na Koh Yao Noi a zrušení Vacation House.
+- Upravené sekce Doprava, Záchytné body pro Google Maps, Do kdy zrušit ubytování zdarma, Předodletový checklist a Orientační rozpočet. Sekce Místa na trase: Krabi je přesunutá do varianty.
+
 ## v117: Koh Yao Noi: Kanitta Homestay (4. 12. 2026)
 
 [web](https://polachp.github.io/dovolena-thajsko-2026/verze/v117/) · [Markdown](verze/v117/thajsko-bangkok-phuket.md) · [rozdíl proti v116](https://github.com/polachp/dovolena-thajsko-2026/compare/43cc963...a361ec7)
