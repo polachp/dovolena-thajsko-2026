@@ -1486,5 +1486,18 @@ window.THAJSKO_VERZE = [
     ],
     "commit": "abc5002",
     "md": "thajsko-bangkok-phuket.md"
+  },
+  {
+    "id": "v119",
+    "datum": "10. 12. 2026",
+    "nazev": "Khao Sok o noc déle, Koh Yao Noi od 15. 12.",
+    "zmeny": [
+      "Kanitta Homestay na Koh Yao Noi je posunutý o den, nově 3 noci 15.–18. 12. se snídaní (dřív 14.–18. 12.). Zrušit zdarma jde do so 12. 12. 23:59 thajského času.",
+      "Khao Sok má 5 nocí (10.–15. 12.), Koh Yao Noi 3 noci (15.–18. 12.). Noc 14.–15. 12. je zatím bez ubytování: když se v Khao Sok bude líbit, zůstává se tam, když ne, odjede se 14. 12. a noc se dořeší jinde.",
+      "Přesun z Khao Sok na Koh Yao Noi je nově v úterý 15. 12. (nebo v pondělí 14. 12.). Program na Koh Yao Noi má dva plné dny.",
+      "Co se ještě dořeší: nový bod Volná noc 14.–15. 12., upravené body ubytování v Khao Sok a přesunu. Upravené tabulky Do kdy zrušit ubytování zdarma, Záchytné body pro Google Maps a Předodletový checklist."
+    ],
+    "commit": "af1cf6b66def92ae5b3ad97bc7709426000c8e01",
+    "md": "thajsko-bangkok-phuket.md"
   }
 ];
