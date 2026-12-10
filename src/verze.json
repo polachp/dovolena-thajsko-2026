@@ -12047,5 +12047,104 @@
       }
     },
     "commit": "abc5002"
+  },
+  {
+    "id": "v119",
+    "datum": "10. 12. 2026",
+    "nazev": "Khao Sok o noc déle, Koh Yao Noi od 15. 12.",
+    "md": "thajsko-bangkok-phuket.md",
+    "smer": [
+      "Bangkok",
+      "Phuket"
+    ],
+    "lede": "",
+    "zmeny": [
+      "Kanitta Homestay na Koh Yao Noi je posunutý o den, nově 3 noci 15.–18. 12. se snídaní (dřív 14.–18. 12.). Zrušit zdarma jde do so 12. 12. 23:59 thajského času.",
+      "Khao Sok má 5 nocí (10.–15. 12.), Koh Yao Noi 3 noci (15.–18. 12.). Noc 14.–15. 12. je zatím bez ubytování: když se v Khao Sok bude líbit, zůstává se tam, když ne, odjede se 14. 12. a noc se dořeší jinde.",
+      "Přesun z Khao Sok na Koh Yao Noi je nově v úterý 15. 12. (nebo v pondělí 14. 12.). Program na Koh Yao Noi má dva plné dny.",
+      "Co se ještě dořeší: nový bod Volná noc 14.–15. 12., upravené body ubytování v Khao Sok a přesunu. Upravené tabulky Do kdy zrušit ubytování zdarma, Záchytné body pro Google Maps a Předodletový checklist."
+    ],
+    "hlavicka": {
+      "eyebrow": "Slow travel · jižní Thajsko · 26. 11.–19. 12. 2026",
+      "facts": [
+        [
+          "Fáze",
+          "6"
+        ],
+        [
+          "Nocí v Thajsku",
+          "22"
+        ],
+        [
+          "Termín",
+          "27. 11.–19. 12."
+        ],
+        [
+          "Bezvízový pobyt",
+          "23 z 30 dní"
+        ]
+      ],
+      "route": [
+        "27.–30. 11.",
+        "30. 11.–4. 12.",
+        "4.–10. 12.",
+        "10.–15. 12.",
+        "15.–18. 12.",
+        "18.–19. 12."
+      ],
+      "mista": [
+        [
+          "Město",
+          "Bangkok"
+        ],
+        [
+          null,
+          "Sam Roi Yot"
+        ],
+        [
+          null,
+          "Ranong, Koh Phayam"
+        ],
+        [
+          "Prales",
+          "Khao Sok, Cheow Lan"
+        ],
+        [
+          "Andaman",
+          "Koh Yao Noi"
+        ],
+        [
+          null,
+          "Phuket, Nai Yang"
+        ]
+      ],
+      "kam": {
+        "Co se ještě dořeší": "pred",
+        "Úvod do Thajska": "zajimavosti",
+        "Zvířata na trase": "zajimavosti",
+        "Záchytné body pro Google Maps": "misto",
+        "Doprava": "misto",
+        "Počasí, teploty a deště": "pred",
+        "Jídlo, pití a bezpečné stravování": "misto",
+        "Seznam povinného vybavení": "pred",
+        "Etiketa": "misto",
+        "Praktické travel hacky": "misto",
+        "Předodletový checklist": "pred",
+        "Šnorchlování a noční safari": "zajimavosti",
+        "Zdraví, bezpečnost a nouzová čísla": "pred",
+        "Orientační rozpočet": "pred",
+        "Mini-slovníček thajských frází": "misto",
+        "Etihad Airways": "pred",
+        "Revolut": "revolut",
+        "Do kdy zrušit ubytování zdarma": "terminy",
+        "Místa na trase: Bangkok": "zajimavosti",
+        "Místa na trase: Sam Roi Yot a Kui Buri": "zajimavosti",
+        "Místa na trase: Prachuap Khiri Khan": "zajimavosti",
+        "Místa na trase: Ranong a Koh Phayam": "zajimavosti",
+        "Místa na trase: Khao Sok": "zajimavosti",
+        "Místa na trase: Koh Yao Noi": "zajimavosti",
+        "Místa na trase: Phuket a Nai Yang": "zajimavosti"
+      }
+    }
   }
 ]
