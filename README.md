@@ -3,6 +3,7 @@
 Itinerář jižního Thajska podle manuálu od Anežky. Aktuální verze: směr Bangkok → Phuket, 26. 11.–19. 12. 2026.
 
 - Web (aktuální verze): https://polachp.github.io/dovolena-thajsko-2026/
+- Deník z cesty: https://polachp.github.io/dovolena-thajsko-2026/denik/ (složka `denik/`, samostatná stránka, build ji nemění)
 - Starší verze: `verze/<id>/` (web i Markdown), přehled v [ZMENY.md](ZMENY.md)
 
 ## Pravidlo číslo jedna: Markdown je zdroj, web se generuje
